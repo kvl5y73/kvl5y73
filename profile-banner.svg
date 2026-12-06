@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="450" viewBox="0 0 1080 450" role="img" aria-labelledby="title desc">
+<title id="title">Ahmed Moutii Kalkhi</title><desc id="desc">Desktop networking and web development. Teal network paths flow into a copper aperture. A terminal panel introduces Ahmed, a computer science and multimedia student at ISITCom.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101b1d"/><stop offset="1" stop-color="#111418"/></linearGradient>
+  <linearGradient id="signal"><stop stop-color="#70e2c3"/><stop offset="1" stop-color="#ffb274"/></linearGradient>
+  <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9ec7be" opacity=".22"/></pattern>
+</defs>
+<rect x="1" y="1" width="1078" height="268" rx="19" fill="url(#bg)" stroke="#40534e" stroke-width="2"/>
+<rect x="650" y="18" width="408" height="233" rx="10" fill="url(#dots)"/>
+<g fill="none" stroke="#72dcbf" stroke-width="2" opacity=".64">
+  <path d="M626 65h106l57 63h79M658 111h57l52 57h74M651 214h97l40-37h60M961 130h73M957 152h61l29 28"/>
+  <circle cx="626" cy="65" r="5"/><circle cx="658" cy="111" r="5"/><circle cx="651" cy="214" r="5"/><circle cx="1034" cy="130" r="5"/>
+</g>
+<g transform="translate(896 137)" fill="none">
+ <circle r="102" stroke="#f4ad76" opacity=".28" stroke-dasharray="3 7" stroke-width="2"/>
+ <circle r="82" fill="#141b1c" stroke="#f4ad76" stroke-width="2"/>
+ <circle r="60" stroke="#f4ad76" opacity=".35"/>
+ <path d="M0-61 34-20 53-30 M53-30 34 20 53 30 M53 30 0 40 0 61 M0 61-34 20-53 30 M-53 30-34-20-53-30 M-53-30 0-40 0-61" stroke="url(#signal)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="42" y="52" fill="#8ce9ce" font-family="monospace" font-size="20" letter-spacing="3">KVL5Y73 / SOUSSE</text>
+<text x="39" y="118" fill="#f1f7f4" font-family="sans-serif" font-size="56" font-weight="700">Ahmed Moutii</text>
+<text x="39" y="177" fill="#f1f7f4" font-family="sans-serif" font-size="56" font-weight="700">Kalkhi</text>
+<path d="M43 196h74" stroke="url(#signal)" stroke-width="3"/>
+<text x="42" y="232" fill="#c3d8d2" font-family="monospace" font-size="22">Desktop networking / Web development</text>
+<rect x="1" y="292" width="1078" height="157" rx="15" fill="#131c1e" stroke="#40534e" stroke-width="2"/>
+<path d="M2 333h1076" stroke="#40534e"/>
+<circle cx="26" cy="313" r="5" fill="#ffb274"/><circle cx="44" cy="313" r="5" fill="#8ce9ce"/><circle cx="62" cy="313" r="5" fill="#5b7470"/>
+<g font-family="monospace" font-size="19"><text x="85" y="319" fill="#a8beba">kvl5y73 ~/profile</text><text x="27" y="372" fill="#8ce9ce">$ cat about.txt</text><text x="27" y="408" fill="#ecf5f2">Computer science and multimedia student at ISITCom.</text><text x="27" y="434" fill="#bcd2cd">Rust desktop tools, responsive web interfaces, and photography.</text></g>
+</svg>
