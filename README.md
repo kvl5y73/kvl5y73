@@ -26,5 +26,3 @@
 ## `$ ./build-together`
 
 I’m interested in projects that bring together Linux, networking, or embedded hardware. If you’re building something in that space, start a conversation on the relevant project.
-
-<p align="center"><strong><a href="https://github.com/kvl5y73/PClient/issues">Discuss PClient ↗</a> &nbsp; · &nbsp; <a href="https://github.com/kvl5y73/portfolio">See my portfolio ↗</a></strong></p>
