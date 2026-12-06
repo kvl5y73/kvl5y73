@@ -2,6 +2,8 @@
 
 <p align="center"><strong><a href="https://github.com/kvl5y73/PClient">Explore PClient ↗</a> &nbsp; · &nbsp; <a href="https://github.com/kvl5y73/portfolio">Browse my portfolio ↗</a></strong></p>
 
+<img src="./project-map.svg" width="1080" alt="Project map connecting PClient and Portfolio with Linux and CTF practice, plus ESP32 and Raspberry Pi hardware tinkering." />
+
 ## `$ ls projects/`
 
 | Project | What I built |
