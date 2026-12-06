@@ -7,6 +7,7 @@
 | Project | What I built |
 | --- | --- |
 | **[PClient](https://github.com/kvl5y73/PClient)** | A Rust desktop client for routing device traffic through a chain of SOCKS5 or HTTP CONNECT proxies. I built the proxy-chain client and packaged it with a Tauri interface for connecting, disconnecting, and checking connection status. |
+| **[HR Portal · Summer Internship Project](https://github.com/kvl5y73/hr-portal)** | At Mitsu Digital, I built a Laravel leave-request portal where employees submit and track requests and HR reviews them. The repository includes the application, a database diagram, setup instructions, and dashboard previews. |
 | **[Portfolio](https://github.com/kvl5y73/portfolio)** | A responsive French-language site for browsing my experience, photography, and design work. I built the Svelte interface and documented its content structure with a JSON schema. |
 
 ## `$ cat experience.txt`
