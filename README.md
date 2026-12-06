@@ -18,12 +18,7 @@
 
 ## `$ ls stack/`
 
-| Area | Tools |
-| :--- | :--- |
-| **Desktop & networking** | `Rust` · `Tauri` · `Tokio` · `rustls` |
-| **Web** | `Svelte` · `TypeScript` · `Vite` · `CSS` · `Laravel` |
-| **Systems & security practice** | `Linux` · Capture the flag (CTF) challenges |
-| **Hardware tinkering** | `ESP32` · `Raspberry Pi` |
+<img src="./technology-stack.svg" width="1080" alt="Technology stack. Desktop and networking: Rust, Tauri, Tokio, rustls. Web development: Svelte, TypeScript, Vite, CSS, Laravel. Systems and security practice: Linux and capture the flag challenges. Hardware tinkering: ESP32 and Raspberry Pi." />
 
 ## `$ git log --stat`
 
